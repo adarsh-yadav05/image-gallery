@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina // Premium Image Gallery</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="gallery-header">
+            <div class="logo">LUMINA</div>
+            <h1>Visual Chronicles</h1>
+            <p class="subtitle">A curated collection of nature, architectural wonders, and abstract expressions.</p>
+        </header>
+
+        <!-- Category Filters -->
+        <nav class="filter-container">
+            <button class="filter-btn active" data-filter="all">All Works</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="architecture">Architecture</button>
+            <button class="filter-btn" data-filter="abstract">Abstract</button>
+        </nav>
+
+        <!-- Gallery Grid -->
+        <main class="gallery-grid" id="galleryGrid">
+            <!-- Nature 1 -->
+            <div class="gallery-item" data-category="nature" data-index="0">
+                <div class="image-wrapper">
+                    <img src="images/nature_1.png" alt="Emerald Cascade Waterfall" loading="lazy">
+                    <div class="item-overlay">
+                        <div class="item-meta">
+                            <span class="category-badge">Nature</span>
+                            <h3>Emerald Cascade</h3>
+                        </div>
+                        <div class="zoom-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nature 2 -->
+            <div class="gallery-item" data-category="nature" data-index="1">
+                <div class="image-wrapper">
+                    <img src="images/nature_2.png" alt="Crimson Peak Sunset" loading="lazy">
+                    <div class="item-overlay">
+                        <div class="item-meta">
+                            <span class="category-badge">Nature</span>
+                            <h3>Crimson Peak</h3>
+                        </div>
+                        <div class="zoom-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nature 3 -->
+            <div class="gallery-item" data-category="nature" data-index="2">
+                <div class="image-wrapper">
+                    <img src="images/nature_3.png" alt="Misty Whispering Woods" loading="lazy">
+                    <div class="item-overlay">
+                        <div class="item-meta">
+                            <span class="category-badge">Nature</span>
+                            <h3>Whispering Woods</h3>
+                        </div>
+                        <div class="zoom-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Architecture 1 -->
+            <div class="gallery-item" data-category="architecture" data-index="3">
+                <div class="image-wrapper">
+                    <img src="images/architecture_1.png" alt="Futuristic Cyberpunk Pinnacle Skyscraper" loading="lazy">
+                    <div class="item-overlay">
+                        <div class="item-meta">
+                            <span class="category-badge">Architecture</span>
+                            <h3>Cyberpunk Pinnacle</h3>
+                        </div>
+                        <div class="zoom-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Architecture 2 -->
+            <div class="gallery-item" data-category="architecture" data-index="4">
+                <div class="image-wrapper">
+                    <img src="images/architecture_2.png" alt="Classic Parisian Corner Facade" loading="lazy">
+                    <div class="item-overlay">
+                        <div class="item-meta">
+                            <span class="category-badge">Architecture</span>
+                            <h3>Parisian Corner</h3>
+                        </div>
+                        <div class="zoom-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Architecture 3 -->
+            <div class="gallery-item" data-category="architecture" data-index="5">
+                <div class="image-wrapper">
+                    <img src="images/architecture_3.png" alt="Minimalist Gallery of Shadows" loading="lazy">
+                    <div class="item-overlay">
+                        <div class="item-meta">
+                            <span class="category-badge">Architecture</span>
+                            <h3>Gallery of Shadows</h3>
+                        </div>
+                        <div class="zoom-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Abstract 1 -->
+            <div class="gallery-item" data-category="abstract" data-index="6">
+                <div class="image-wrapper">
+                    <img src="images/abstract_1.png" alt="Vibrant Neon Marble Fluid Art" loading="lazy">
+                    <div class="item-overlay">
+                        <div class="item-meta">
+                            <span class="category-badge">Abstract</span>
+                            <h3>Neon Marble</h3>
+                        </div>
+                        <div class="zoom-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Abstract 2 -->
+            <div class="gallery-item" data-category="abstract" data-index="7">
+                <div class="image-wrapper">
+                    <img src="images/abstract_2.png" alt="Geometric Silence 3D render" loading="lazy">
+                    <div class="item-overlay">
+                        <div class="item-meta">
+                            <span class="category-badge">Abstract</span>
+                            <h3>Geometric Silence</h3>
+                        </div>
+                        <div class="zoom-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Abstract 3 -->
+            <div class="gallery-item" data-category="abstract" data-index="8">
+                <div class="image-wrapper">
+                    <img src="images/abstract_3.png" alt="Watercolor Symphony Painting" loading="lazy">
+                    <div class="item-overlay">
+                        <div class="item-meta">
+                            <span class="category-badge">Abstract</span>
+                            <h3>Watercolor Symphony</h3>
+                        </div>
+                        <div class="zoom-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image preview">
+        <!-- Close Button -->
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+
+        <!-- Navigation Buttons -->
+        <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous image">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+
+        <div class="lightbox-content">
+            <img class="lightbox-image" id="lightboxImg" src="" alt="">
+        </div>
+
+        <button class="lightbox-nav next" id="lightboxNext" aria-label="Next image">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+
+        <!-- Caption / Info Footer -->
+        <div class="lightbox-caption">
+            <div class="lightbox-meta">
+                <span class="lightbox-badge" id="lightboxBadge">Nature</span>
+                <h2 class="lightbox-title" id="lightboxTitle">Image Title</h2>
+            </div>
+            <div class="lightbox-counter" id="lightboxCounter">1 of 9</div>
+        </div>
+    </div>
+
+    <!-- JavaScript logic -->
+    <script src="script.js"></script>
+</body>
+</html>
